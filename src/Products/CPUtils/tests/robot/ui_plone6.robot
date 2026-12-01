@@ -1,6 +1,5 @@
 *** Settings ***
-Documentation  Plone 6 Classic UI keywords. Same keyword names and arguments as ui_plone4.robot.
-...            Robot Framework 3.0 syntax: shared with the Plone 4.3 (Python 2) environment.
+Documentation  Plone 6 Classic UI keywords.
 ...            Login form checked on Plone 6.1 and 6.2 (imio.history, Products.CPUtils).
 Resource  plone/app/robotframework/selenium.robot
 Resource  plone/app/robotframework/keywords.robot

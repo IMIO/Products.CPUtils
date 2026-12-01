@@ -1,7 +1,6 @@
 *** Settings ***
-Documentation  Products.CPUtils keywords, built on the ui_plone${PLONE_MAJOR}.robot keywords.
-...            Robot Framework 3.0 syntax (shared with the Plone 4.3 environment).
-Resource  ui_plone${PLONE_MAJOR}.robot
+Documentation  Products.CPUtils keywords, built on the ui_plone6.robot keywords.
+Resource  ui_plone6.robot
 
 
 *** Variables ***
